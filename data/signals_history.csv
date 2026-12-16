@@ -391,3 +391,10 @@ date,id,status,progress
 2026-12-15,power,turn,1.25
 2026-12-15,squeeze,watch,1.25
 2026-12-15,term,pending,
+2026-12-16,breakeven,watch,1.25
+2026-12-16,capex,steady,0.0
+2026-12-16,new_rent,watch,0.7734
+2026-12-16,old_rent,watch,0.8636
+2026-12-16,power,turn,1.25
+2026-12-16,squeeze,watch,1.25
+2026-12-16,term,pending,
