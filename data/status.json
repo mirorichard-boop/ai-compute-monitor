@@ -1,49 +1,49 @@
 {
   "artificial_analysis": {
     "error": "AA_API_KEY not set",
-    "last_attempt": "2026-12-20T18:11:59+00:00",
+    "last_attempt": "2026-12-21T21:58:24+00:00",
     "state": "skipped"
   },
   "edgar": {
     "error": null,
-    "last_attempt": "2026-12-20T18:11:57+00:00",
-    "last_success": "2026-12-20T18:11:57+00:00",
+    "last_attempt": "2026-12-21T21:58:19+00:00",
+    "last_success": "2026-12-21T21:58:19+00:00",
     "note": "MSFT capex 2026-09-30 $39.4B; GOOGL capex 2026-09-30 $51.4B; AMZN capex 2026-09-30 $77.3B; META capex 2026-09-30 $33.9B; ORCL capex 2026-11-30 $30.8B; NVDA revenue 2026-10-25 $115.8B",
     "state": "ok"
   },
   "eia": {
     "error": "RuntimeError: GET failed: https://api.eia.gov/v2/electricity/retail-sales/data/: HTTP Error 403: Forbidden",
-    "last_attempt": "2026-12-20T18:11:59+00:00",
+    "last_attempt": "2026-12-21T21:58:23+00:00",
     "last_success": "2026-12-18T18:42:34+00:00",
     "note": "630 retail-price rows, 5815 demand rows",
     "state": "error"
   },
   "epoch": {
     "error": null,
-    "last_attempt": "2026-12-20T18:11:56+00:00",
-    "last_success": "2026-12-20T18:11:56+00:00",
+    "last_attempt": "2026-12-21T21:58:18+00:00",
+    "last_success": "2026-12-21T21:58:18+00:00",
     "note": "119 price-backfill rows through 2025-02-05; 101 data centers, 54,448 MW tracked at 2030-03",
     "state": "ok"
   },
   "openrouter": {
     "error": null,
-    "last_attempt": "2026-12-20T18:11:54+00:00",
-    "last_success": "2026-12-20T18:11:54+00:00",
-    "note": "11 models, 34 endpoints; reference has 19 providers, median output $0.42/Mtok",
+    "last_attempt": "2026-12-21T21:58:17+00:00",
+    "last_success": "2026-12-21T21:58:17+00:00",
+    "note": "11 models, 34 endpoints; reference has 19 providers, median output $0.50/Mtok",
     "state": "ok"
   },
   "ornn": {
     "error": null,
-    "last_attempt": "2026-12-20T18:11:54+00:00",
-    "last_success": "2026-12-20T18:11:54+00:00",
-    "note": "OCPI 360 rows through 2026-12-19 (H100 $2.62); OTPI 352 lab rows, 176 class rows",
+    "last_attempt": "2026-12-21T21:58:17+00:00",
+    "last_success": "2026-12-21T21:58:17+00:00",
+    "note": "OCPI 360 rows through 2026-12-20 (H100 $2.63); OTPI 352 lab rows, 176 class rows",
     "state": "ok"
   },
   "vast": {
     "error": null,
-    "last_attempt": "2026-12-20T18:11:55+00:00",
-    "last_success": "2026-12-20T18:11:55+00:00",
-    "note": "A100 SXM4 n=64 med $0.93; H100 SXM n=13 med $3.40; H200 n=16 med $4.64; B200 n=22 med $7.50",
+    "last_attempt": "2026-12-21T21:58:18+00:00",
+    "last_success": "2026-12-21T21:58:18+00:00",
+    "note": "A100 SXM4 n=52 med $0.94; H100 SXM n=11 med $2.14; H200 n=11 med $3.67; B200 n=19 med $7.81",
     "state": "ok"
   }
 }
