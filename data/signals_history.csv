@@ -461,3 +461,10 @@ date,id,status,progress
 2026-12-25,power,turn,1.25
 2026-12-25,squeeze,turn,1.25
 2026-12-25,term,pending,
+2026-12-26,breakeven,watch,1.25
+2026-12-26,capex,steady,0.0
+2026-12-26,new_rent,turn,1.1453
+2026-12-26,old_rent,turn,1.0343
+2026-12-26,power,turn,1.25
+2026-12-26,squeeze,turn,1.25
+2026-12-26,term,pending,
