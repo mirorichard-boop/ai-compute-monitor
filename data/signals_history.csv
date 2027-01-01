@@ -503,3 +503,10 @@ date,id,status,progress
 2026-12-31,power,turn,1.25
 2026-12-31,squeeze,watch,1.25
 2026-12-31,term,pending,
+2027-01-01,breakeven,watch,1.25
+2027-01-01,capex,steady,0.0
+2027-01-01,new_rent,watch,0.9797
+2027-01-01,old_rent,watch,0.9781
+2027-01-01,power,turn,1.25
+2027-01-01,squeeze,turn,1.25
+2027-01-01,term,pending,
